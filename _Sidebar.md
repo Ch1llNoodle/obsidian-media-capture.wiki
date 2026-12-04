@@ -1,6 +1,6 @@
 <!-- Maintained in docs/wiki; publish with npm run wiki:publish. -->
 
-<details>
+<details open>
 <summary><strong>English</strong></summary>
 
 - [Home](Home)
