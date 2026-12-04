@@ -1,6 +1,7 @@
 <!-- Maintained in docs/wiki; publish with npm run wiki:publish. -->
 
-### English
+<details>
+<summary><strong>English</strong></summary>
 
 - [Home](Home)
 - [First record](Getting-started)
@@ -10,9 +11,10 @@
 - [Sample vault](Sample-vault)
 - [Troubleshooting](Troubleshooting)
 
----
+</details>
 
-### 简体中文
+<details>
+<summary><strong>简体中文</strong></summary>
 
 - [使用手册首页](Home-zh-CN)
 - [安装与第一次采集](Getting-started-zh-CN)
@@ -22,9 +24,10 @@
 - [示例笔记库](Sample-vault-zh-CN)
 - [常见问题](Troubleshooting-zh-CN)
 
----
+</details>
 
-### Français
+<details>
+<summary><strong>Français</strong></summary>
 
 - [Accueil](Home-fr)
 - [Premier enregistrement](Getting-started-fr)
@@ -34,9 +37,10 @@
 - [Coffre exemple](Sample-vault-fr)
 - [Dépannage](Troubleshooting-fr)
 
----
+</details>
 
-### 日本語
+<details>
+<summary><strong>日本語</strong></summary>
 
 - [ホーム](Home-ja)
 - [インストールと初回記録](Getting-started-ja)
@@ -46,9 +50,10 @@
 - [サンプル保管庫](Sample-vault-ja)
 - [トラブルシューティング](Troubleshooting-ja)
 
----
+</details>
 
-### Deutsch
+<details>
+<summary><strong>Deutsch</strong></summary>
 
 - [Startseite](Home-de)
 - [Erster Eintrag](Getting-started-de)
@@ -57,6 +62,8 @@
 - [Dienst-Zugangsdaten](Service-connections-de)
 - [Beispiel-Vault](Sample-vault-de)
 - [Fehlerbehebung](Troubleshooting-de)
+
+</details>
 
 ---
 
