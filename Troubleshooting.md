@@ -1,6 +1,6 @@
 <!-- Maintained in docs/wiki; publish with npm run wiki:publish. -->
 
-> **English** · [简体中文](Troubleshooting-zh-CN) · [Français](Troubleshooting-fr)
+> **English** · [简体中文](Troubleshooting-zh-CN) · [Français](Troubleshooting-fr) · [日本語](Troubleshooting-ja) · [Deutsch](Troubleshooting-de)
 
 ## Common issues
 

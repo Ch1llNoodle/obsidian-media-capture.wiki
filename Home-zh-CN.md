@@ -1,6 +1,6 @@
 <!-- Maintained in docs/wiki; publish with npm run wiki:publish. -->
 
-> [English](Home) · **简体中文** · [Français](Home-fr)
+> [English](Home) · **简体中文** · [Français](Home-fr) · [日本語](Home-ja) · [Deutsch](Home-de)
 
 **Media Capture** 可将播客与视频分享链接保存为 Obsidian 中的普通 Markdown 笔记。
 

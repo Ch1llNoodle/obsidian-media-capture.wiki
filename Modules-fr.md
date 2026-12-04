@@ -1,6 +1,6 @@
 <!-- Maintained in docs/wiki; publish with npm run wiki:publish. -->
 
-> [English](Modules) · [简体中文](Modules-zh-CN) · **Français**
+> [English](Modules) · [简体中文](Modules-zh-CN) · **Français** · [日本語](Modules-ja) · [Deutsch](Modules-de)
 
 Dans **Paramètres → Media Capture → Fonctions**, activez uniquement les modules dont vous avez besoin. Le guide d’aide intégré détaille préparation, actions et résultats, tandis que les paramètres restent centrés sur les interrupteurs et réglages.
 

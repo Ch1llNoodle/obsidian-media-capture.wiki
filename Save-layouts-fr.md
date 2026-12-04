@@ -1,6 +1,6 @@
 <!-- Maintained in docs/wiki; publish with npm run wiki:publish. -->
 
-> [English](Save-layouts) · [简体中文](Save-layouts-zh-CN) · **Français**
+> [English](Save-layouts) · [简体中文](Save-layouts-zh-CN) · **Français** · [日本語](Save-layouts-ja) · [Deutsch](Save-layouts-de)
 
 Ouvrez **Paramètres → Media Capture → Fonctions → Capture de médias → Réglages de la fonction**, choisissez un préréglage puis appliquez-le.
 

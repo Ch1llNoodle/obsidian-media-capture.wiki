@@ -1,6 +1,6 @@
 <!-- Maintained in docs/wiki; publish with npm run wiki:publish. -->
 
-> [English](Home) · [简体中文](Home-zh-CN) · **Français**
+> [English](Home) · [简体中文](Home-zh-CN) · **Français** · [日本語](Home-ja) · [Deutsch](Home-de)
 
 **Media Capture** enregistre vos liens de podcasts et vidéos sous forme de notes Markdown ordinaires dans Obsidian.
 

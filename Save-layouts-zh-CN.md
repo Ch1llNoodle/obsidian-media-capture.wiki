@@ -1,6 +1,6 @@
 <!-- Maintained in docs/wiki; publish with npm run wiki:publish. -->
 
-> [English](Save-layouts) · **简体中文** · [Français](Save-layouts-fr)
+> [English](Save-layouts) · **简体中文** · [Français](Save-layouts-fr) · [日本語](Save-layouts-ja) · [Deutsch](Save-layouts-de)
 
 打开 **设置 → Media Capture → 功能 → 媒体采集 → 功能设置**，选择预设后点击 **应用预设**。
 

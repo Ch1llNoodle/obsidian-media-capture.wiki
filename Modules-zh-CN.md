@@ -1,6 +1,6 @@
 <!-- Maintained in docs/wiki; publish with npm run wiki:publish. -->
 
-> [English](Modules) · **简体中文** · [Français](Modules-fr)
+> [English](Modules) · **简体中文** · [Français](Modules-fr) · [日本語](Modules-ja) · [Deutsch](Modules-de)
 
 在 **设置 → Media Capture → 功能** 中按需开启模块即可。内置使用指南的“各功能用法”会说明每个模块的准备、操作与结果，设置页则专注于开关与参数配置。
 

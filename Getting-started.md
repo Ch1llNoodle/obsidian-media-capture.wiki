@@ -1,6 +1,6 @@
 <!-- Maintained in docs/wiki; publish with npm run wiki:publish. -->
 
-> **English** · [简体中文](Getting-started-zh-CN) · [Français](Getting-started-fr)
+> **English** · [简体中文](Getting-started-zh-CN) · [Français](Getting-started-fr) · [日本語](Getting-started-ja) · [Deutsch](Getting-started-de)
 
 Requires **Obsidian 1.8.7** or later.
 

@@ -1,6 +1,6 @@
 <!-- Maintained in docs/wiki; publish with npm run wiki:publish. -->
 
-> **English** · [简体中文](Save-layouts-zh-CN) · [Français](Save-layouts-fr)
+> **English** · [简体中文](Save-layouts-zh-CN) · [Français](Save-layouts-fr) · [日本語](Save-layouts-ja) · [Deutsch](Save-layouts-de)
 
 Open **Settings → Media Capture → Features → Media capture → Feature settings**, choose a preset, and select **Apply preset**.
 

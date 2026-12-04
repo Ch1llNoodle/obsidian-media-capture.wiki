@@ -1,6 +1,6 @@
 <!-- Maintained in docs/wiki; publish with npm run wiki:publish. -->
 
-> **English** · [简体中文](Modules-zh-CN) · [Français](Modules-fr)
+> **English** · [简体中文](Modules-zh-CN) · [Français](Modules-fr) · [日本語](Modules-ja) · [Deutsch](Modules-de)
 
 Enable only the modules you need under **Settings → Media Capture → Features**. The in-app help guide explains preparation, actions, and expected results for each feature, while settings stay focused on switches and configuration.
 
