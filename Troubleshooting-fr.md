@@ -22,7 +22,7 @@
 
 > [!WARNING]
 > - **Études** cible uniquement la date **du jour** dans le fuseau choisi — ne l’utilisez pas pour remplir un jour passé.
-> - **Session Douban expirée :** reconnectez-vous depuis le plugin Douban.
+> - **Douban** · Si la session expire, reconnectez-vous par QR code dans Media Capture → Services.
 > - **Zones synchronisées gérées :** placez vos notes personnelles hors des blocs gérés.
 
 > [!TIP]

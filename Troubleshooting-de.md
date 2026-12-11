@@ -22,7 +22,7 @@
 
 > [!WARNING]
 > - **Lern-Sync** aktualisiert ausschließlich den **heutigen Tag** in der Zeitzone der Seite — verwende ihn nicht zum Nachtragen vergangener Tage.
-> - **Douban-Anmeldung:** Schlägt die Synchronisierung wegen einer abgelaufenen Sitzung fehl, melde dich im Douban-Plugin erneut an.
+> - **Douban** · Bei abgelaufener Sitzung unter Media Capture → Dienste erneut per QR-Code anmelden.
 > - **Verwaltete Sync-Bereiche:** Halte eigene Notizen außerhalb verwalteter Sync-Blöcke.
 
 > [!TIP]

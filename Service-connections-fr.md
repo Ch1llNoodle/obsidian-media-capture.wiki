@@ -19,11 +19,11 @@ Après avoir activé un module ou sélectionné une source quotidienne, ouvrez *
 | **Message** | DeepSeek | Clé API |
 | **Poésie** | Jinrishici | User Token |
 | **Phase lunaire** | `wttr.in` | Aucun |
+| Douban | Douban | Activez Douban. Dans Media Capture → Services, sélectionnez **Connexion par QR code** et scannez le code avec l’application Douban (la session est vérifiée avant d’être enregistrée). |
 
 ### Fonctions sans clé de service
 
 - **Capture de médias**, **Lecture**, **Sport** et **Journal des tâches** ne nécessitent aucune de ces clés.
-- **Douban** réutilise la session enregistrée par le plugin Douban sans demander de second mot de passe.
 
 ## Sécurité et stockage
 

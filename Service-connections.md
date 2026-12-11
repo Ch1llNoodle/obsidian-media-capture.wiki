@@ -2,7 +2,7 @@
 
 > **English** · [简体中文](Service-connections-zh-CN) · [Français](Service-connections-fr) · [日本語](Service-connections-ja) · [Deutsch](Service-connections-de)
 
-After enabling a module or selecting a Daily source, open **Settings → Media Capture → Service connections**. Only the credentials required by your active features are shown (Amap is shared by place search and weather).
+After enabling a module or selecting a Daily source, open **Settings → Media Capture → Services**. Only the credentials required by your active features are shown (Amap is shared by place search and weather).
 
 > [!NOTE]
 > Input fields are masked by default; select the eye icon to reveal a value temporarily. A filled field indicates a saved value — it does **not** automatically verify connectivity.
@@ -19,11 +19,11 @@ After enabling a module or selecting a Daily source, open **Settings → Media C
 | **Greeting** | DeepSeek | API Key |
 | **Poetry** | Jinrishici | User Token |
 | **Moon phase** | `wttr.in` | None required |
+| Douban | Douban | Enable Douban sync. In Media Capture → Services, select **Scan QR to sign in** and scan the QR code with the Douban app (verified automatically before saving). |
 
 ### Features that need no service keys
 
 - **Media capture**, **Reading tracking**, **Exercise tracking**, and **Task completion log** do not require any keys here.
-- **Douban sync** reuses the login session saved by the Douban plugin and does not ask for a separate password.
 
 ## Security & storage
 

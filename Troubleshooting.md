@@ -22,7 +22,7 @@
 
 > [!WARNING]
 > - **Study sync** only updates **today** in the page’s timezone — do not use it to backfill historical dates.
-> - **Douban authentication:** If sync fails due to an expired session, sign in again through the Douban plugin.
+> - **Douban** · If the session expires, open Media Capture → Services and sign in again with a QR code.
 > - **Managed sync regions:** Keep handwritten notes outside managed sync blocks.
 
 > [!TIP]
