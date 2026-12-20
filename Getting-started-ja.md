@@ -2,7 +2,7 @@
 
 > [English](Getting-started) · [简体中文](Getting-started-zh-CN) · [Français](Getting-started-fr) · **日本語** · [Deutsch](Getting-started-de)
 
-**Obsidian 1.8.7** 以降が必要です。
+**Obsidian 1.11.4** 以降が必要です。
 
 ## インストール
 

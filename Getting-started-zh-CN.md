@@ -2,7 +2,7 @@
 
 > [English](Getting-started) · **简体中文** · [Français](Getting-started-fr) · [日本語](Getting-started-ja) · [Deutsch](Getting-started-de)
 
-要求 **Obsidian 1.8.7** 或更高版本。
+要求 **Obsidian 1.11.4** 或更高版本。
 
 ## 安装方式
 
