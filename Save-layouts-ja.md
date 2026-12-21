@@ -2,7 +2,7 @@
 
 > [English](Save-layouts) · [简体中文](Save-layouts-zh-CN) · [Français](Save-layouts-fr) · **日本語** · [Deutsch](Save-layouts-de)
 
-**設定 → Media Capture → 機能 → 機能設定** を開き、プリセットを選んで **プリセットを適用** を選択します。
+**設定 → Media Capture → 保存先** を開き、プリセットを選んで **プリセットを適用** を選択します。
 
 > [!NOTE]
 > プリセットを適用するとカスタムルールは無効になります。設定とファイルは保持され、再度有効にできます。
