@@ -2,7 +2,7 @@
 
 > [English](Save-layouts) · [简体中文](Save-layouts-zh-CN) · **Français** · [日本語](Save-layouts-ja) · [Deutsch](Save-layouts-de)
 
-Ouvrez **Paramètres → Media Capture → Fonctions → Capture de médias → Réglages de la fonction**, choisissez un préréglage puis appliquez-le.
+Ouvrez **Paramètres → Media Capture → Fonctions → Réglages de la fonction**, choisissez un préréglage puis appliquez-le.
 
 > [!NOTE]
 > Un préréglage désactive les règles personnalisées et conserve leurs paramètres et fichiers. Réactivez ces règles pour les réutiliser.

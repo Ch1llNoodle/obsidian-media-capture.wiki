@@ -2,7 +2,7 @@
 
 > [English](Getting-started) · [简体中文](Getting-started-zh-CN) · [Français](Getting-started-fr) · [日本語](Getting-started-ja) · **Deutsch**
 
-Erfordert **Obsidian 1.11.4** oder neuer.
+Media Capture 0.26.0 erfordert **Obsidian 1.13.0** oder neuer.
 
 ## Installation
 
@@ -37,7 +37,8 @@ Erfordert **Obsidian 1.11.4** oder neuer.
 
 - **Ausgabe anpassen:** Siehe [Speicher-Layouts](Save-layouts-de), um vom Sammelprotokoll zu Einzelnotizen oder Dateien pro Sendung zu wechseln.
 - **Erledigte Aufgaben protokollieren:** Richte zuerst Obsidians Kern-Plugin **Tagesnotizen** ein, aktiviere **Aufgabenprotokoll**, hake eine normale Markdown-Aufgabe ab und öffne die heutige Tagesnotiz.
-- **In-App-Hilfe:** Die Einstellungen öffnen standardmäßig unter **Funktionen**. Das Hilfe-Symbol neben dem Titel und der Befehl **Einstiegshilfe öffnen** stehen jederzeit bereit.
+- Suche in den Obsidian-Einstellungen nach **Cover-Ordner**, **Zugangsdaten synchronisieren** oder **Häufige Voreinstellungen**, um die passende Seite zu öffnen. Bei deaktivierter Serienverfolgung führt die Suche nach TMDB zuerst zum Schalter der Funktion.
+- **In-App-Hilfe:** Das Hilfe-Symbol neben dem Titel und der Befehl **Einstiegshilfe öffnen** stehen jederzeit bereit.
 
 > [!NOTE]
 > Mobile Erfassung und externe Wiedergabe müssen noch auf deinem jeweiligen Gerät getestet werden.
