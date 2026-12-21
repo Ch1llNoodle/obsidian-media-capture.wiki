@@ -2,7 +2,7 @@
 
 > [English](Getting-started) · [简体中文](Getting-started-zh-CN) · [Français](Getting-started-fr) · **日本語** · [Deutsch](Getting-started-de)
 
-Media Capture 0.26.0 には **Obsidian 1.13.0** 以降が必要です。
+Media Capture 1.0.0 には **Obsidian 1.13.0** 以降が必要です。
 
 ## インストール
 
